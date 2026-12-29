@@ -1,0 +1,14 @@
+C:\Users\yab\LoginTest\bin\Debug\net9.0-windows\LoginTest.exe
+C:\Users\yab\LoginTest\bin\Debug\net9.0-windows\LoginTest.deps.json
+C:\Users\yab\LoginTest\bin\Debug\net9.0-windows\LoginTest.runtimeconfig.json
+C:\Users\yab\LoginTest\bin\Debug\net9.0-windows\LoginTest.dll
+C:\Users\yab\LoginTest\bin\Debug\net9.0-windows\LoginTest.pdb
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\LoginTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\LoginTest.AssemblyInfoInputs.cache
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\LoginTest.AssemblyInfo.cs
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\LoginTest.csproj.CoreCompileInputs.cache
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\LoginTest.dll
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\refint\LoginTest.dll
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\LoginTest.pdb
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\LoginTest.genruntimeconfig.cache
+C:\Users\yab\LoginTest\obj\Debug\net9.0-windows\ref\LoginTest.dll
